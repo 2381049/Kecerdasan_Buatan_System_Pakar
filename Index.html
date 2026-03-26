@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Pakar Kerusakan Komputer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Diagnosa Kerusakan Komputer</h1>
+        <hr>
+        <p>Centang gejala yang muncul pada komputer Anda:</p>
+
+        <div id="gejala-list">
+            <label><input type="checkbox" id="B1"> B1 - Tidak ada gambar tertampil di monitor</label>
+            <label><input type="checkbox" id="B2"> B2 - Terdapat garis horisontal / vertikal di tengah monitor</label>
+            <label><input type="checkbox" id="B3"> B3 - Tidak ada tampilan awal bios</label>
+            <label><input type="checkbox" id="B4"> B4 - Muncul pesan error pada bios</label>
+            <label><input type="checkbox" id="B5"> B5 - Alarm bios berbunyi</label>
+            <label><input type="checkbox" id="B6"> B6 - Terdengar suara aneh pada HDD</label>
+            <label><input type="checkbox" id="B7"> B7 - Sering terjadi hang/crash saat menjalankan aplikasi</label>
+            <label><input type="checkbox" id="B8"> B8 - Selalu Scandisk ketika booting</label>
+            <label><input type="checkbox" id="B9"> B9 - Muncul pesan error saat menjalankan game atau aplikasi grafis</label>
+            <label><input type="checkbox" id="B10"> B10 - Device driver tidak terdeteksi dalam device manager</label>
+            <label><input type="checkbox" id="B11"> B11 - Tiba-tiba OS melakukan restart otomatis</label>
+            <label><input type="checkbox" id="B12"> B12 - Keluarnya blue screen pada OS Windows</label>
+            <label><input type="checkbox" id="B13"> B13 - Suara tidak keluar meskipun driver sudah benar</label>
+            <label><input type="checkbox" id="B14"> B14 - Muncul pesan error saat menjalankan aplikasi audio</label>
+            <label><input type="checkbox" id="B15"> B15 - Muncul pesan error saat pertama OS di load dari HDD</label>
+            <label><input type="checkbox" id="B16"> B16 - Tidak ada tanda perangkat bekerja (kipas mati)</label>
+            <label><input type="checkbox" id="B17"> B17 - Sering tiba-tiba mati tanpa sebab</label>
+            <label><input type="checkbox" id="B18"> B18 - Muncul pesan Windows kekurangan virtual memori</label>
+            <label><input type="checkbox" id="B19"> B19 - Aplikasi berjalan lambat / respon lambat</label>
+            <label><input type="checkbox" id="B20"> B20 - Kinerja grafis terasa sangat berat</label>
+            <label><input type="checkbox" id="B21"> B21 - Device tidak terdeteksi dalam bios</label>
+            <label><input type="checkbox" id="B22"> B22 - Informasi deteksi yang salah dalam bios</label>
+            <label><input type="checkbox" id="B23"> B23 - Hanya sebagian perangkat yang bekerja</label>
+            <label><input type="checkbox" id="B24"> B24 - Sebagian/seluruh karakter inputan mati</label>
+            <label><input type="checkbox" id="B25"> B25 - Pointer mouse tidak merespon gerakan</label>
+        </div>
+
+        <button onclick="diagnosa()">Analisis Kerusakan</button>
+
+        <div id="hasil-box">
+            <h3>Hasil Diagnosa:</h3>
+            <p id="hasil-teks">Silakan pilih gejala terlebih dahulu.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

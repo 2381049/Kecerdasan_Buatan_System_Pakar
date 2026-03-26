@@ -1,0 +1,10 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; padding: 20px; }
+.container { max-width: 700px; margin: auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+h1 { text-align: center; color: #1a73e8; margin-bottom: 5px; }
+hr { border: 0; border-top: 1px solid #eee; margin-bottom: 20px; }
+#gejala-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 25px; max-height: 400px; overflow-y: auto; padding-right: 10px; }
+label { padding: 10px; background: #f8f9fa; border-radius: 5px; cursor: pointer; transition: 0.2s; border: 1px solid #eee; }
+label:hover { background: #e8f0fe; border-color: #1a73e8; }
+button { width: 100%; padding: 15px; background: #1a73e8; color: white; border: none; border-radius: 8px; cursor: pointer; font-size: 18px; font-weight: bold; }
+button:hover { background: #1557b0; }
+#hasil-box { margin-top: 25px; padding: 20px; border-radius: 8px; background: #fff3f3; border: 1px solid #ffcdd2; }
